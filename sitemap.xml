@@ -1,18 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
     <loc>https://christianaugustomx.github.io/chronos-arte-mexico-website/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/en/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://christianaugustomx.github.io/chronos-arte-mexico-website/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/en/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
     <loc>https://christianaugustomx.github.io/chronos-arte-mexico-website/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/en/privacy.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://christianaugustomx.github.io/chronos-arte-mexico-website/en/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://christianaugustomx.github.io/chronos-arte-mexico-website/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://christianaugustomx.github.io/chronos-arte-mexico-website/en/support.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://christianaugustomx.github.io/chronos-arte-mexico-website/en/support.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
